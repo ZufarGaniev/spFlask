@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>Редактировать животное</title>
+</head>
+<body>
+    <h1>Редактирование</h1>
+
+    <form method="POST">
+        <p>Имя: <input type="text" name="name" value="{{ animal.name }}" required></p>
+        <p>Вид: <input type="text" name="kind" value="{{ animal.kind }}" required></p>
+        <p>Возраст: <input type="number" name="age" value="{{ animal.age }}" min="0" required></p>
+        <button type="submit">Сохранить</button>
+    </form>
+
+    <p><a href="/">Назад</a></p>
+</body>
+</html>
